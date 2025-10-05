@@ -1,0 +1,17 @@
+# .gitignore
+
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Notebook checkpoint files
+.ipynb_checkpoints
+
+# Large data files (optional, if your data is too big for Git)
+# data/
+
+# Saved models
+saved_models/

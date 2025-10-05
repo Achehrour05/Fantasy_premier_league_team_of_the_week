@@ -1,0 +1,28 @@
+pandas
+Role: Data manipulation and analysis.
+Use: Load data (CSV, Excel, etc.), clean, transform, and explore datasets using DataFrame and Series structures.
+-----------------------------------------------------------
+scikit-learn (a.k.a. sklearn)
+Role: Machine learning toolkit.
+Use: Provides algorithms (regression, classification, clustering), model evaluation tools, and preprocessing.
+-----------------------------------------------------------
+lightgbm
+Role: Fast gradient boosting framework by Microsoft.
+Use: Efficient for training decision tree models, especially on large datasets. Works well for tabular data.
+-----------------------------------------------------------
+joblib
+Role: Model saving/loading (serialization).
+Use: Save trained models and pipelines to disk and reload them later without retraining.
+-----------------------------------------------------------
+jupyterlab
+Role: Interactive development environment (IDE).
+Use: Run code in cells, visualize outputs inline, write documentation with markdown — great for experiments and reports.
+-----------------------------------------------------------
+matplotlib
+Role: Plotting and visualizing data.
+Use: Create line plots, bar charts, histograms, etc.
+-----------------------------------------------------------
+seaborn
+Role: Statistical data visualization (built on top of matplotlib).
+Use: Prettier and more complex plots like heatmaps, violin plots, and pairplots.
+-----------------------------------------------------------
